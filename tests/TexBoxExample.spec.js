@@ -11,11 +11,11 @@ test.describe('TextBox Example Tests', () => {
 
   test('text box tests', async ({ page }) => {
     // 01) Type your name
-    await page.locator('#j_idt88\\:name').fill('Mohamed Hashir');
+    await page.locator('#j_idt88\\:name').fill('sachith maduwantha');
 
     // 02) Append Country to this City.
     const appendText = page.locator('#j_idt88\\:j_idt91');
-    await appendText.fill('India');
+    await appendText.fill('Sri Lanka');
 
     // 03) Verify if text box is disabled
     const disabledInput = page.locator('input[name="j_idt88:j_idt93"]');
@@ -32,7 +32,7 @@ test.describe('TextBox Example Tests', () => {
 
     // 06) Type email and Tab. Confirm control moved to next element.
     const emailInput = page.locator('#j_idt88\\:j_idt99');
-    await emailInput.fill('hashirhasmy11@gmail.com');
+    await emailInput.fill('sachith@gmail.com');
     await emailInput.press('Tab');
     
     // Verify focus moved to next element by checking if another element is focused
